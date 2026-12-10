@@ -1,0 +1,12 @@
+{
+    "model": "Random Forest Regressor",
+    "test_split": "GroupShuffleSplit by Order ID",
+    "shared_orders": 0,
+    "mae": 18.561715230941132,
+    "rmse": 82.84409762855311,
+    "r2": 0.8726350562240488,
+    "loss_detection_accuracy": 0.9484029484029484,
+    "loss_precision": 0.8760806916426513,
+    "loss_recall": 0.8306010928961749,
+    "loss_f1": 0.8527349228611502
+}
